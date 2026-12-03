@@ -10,7 +10,7 @@ When I’m not coding, I’m probably learning new tools, experimenting with eth
 -  I’m currently working on **full-stack web apps** & **cybersecurity tools**  
 -  I’m diving deep into **API security, ethical hacking & advanced JavaScript frameworks**  
 -  I’m looking to collaborate on **open-source projects and security research**  
--  Fun fact: I love **turning coffee ☕ into code** and I enjoy building tools that break things (ethically)  
+-  Fun fact: I love **turning coffee into code** and I enjoy building tools that break things (ethically)  
 
 ---
 
