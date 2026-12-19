@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Rmen (Ezra)</h1>
-<h3 align="center"> Web Developer |  Cybersecurity Enthusiast |  Open Source Learner</h3>
+<h3 align="center"> Web Developer |  Cybersecurity Analyst</h3>
 
 ---
 
